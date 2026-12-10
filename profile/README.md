@@ -54,7 +54,7 @@ npx -y skills add vargHQ/skills --all --copy -y
 
 Every model has a page with its price, its parameters and a call to copy: [varg.ai/models](https://varg.ai/models).
 
-[Kling 4.0](https://varg.ai/models/kling_v4) · [Veo 3.1](https://varg.ai/models/veo_3_1) · [Seedance 2.5](https://varg.ai/models/seedance_2_5) · [FLUX 3](https://varg.ai/models/flux_3) · [Wan 3](https://varg.ai/models/wan_3) · [GPT Image 2.5](https://varg.ai/models/gpt_image_2_5) · [Nano Banana 2.1](https://varg.ai/models/nano_banana_2_1) · [ElevenLabs v3](https://varg.ai/models/eleven_v3)
+[Kling 4.0](https://varg.ai/models/kling_v4) · [Veo 3.1](https://varg.ai/models/veo_3_1) · [Seedance 2.5](https://varg.ai/models/seedance_2_5) · [FLUX 3](https://varg.ai/models/flux_3) · [Wan 3](https://varg.ai/models/wan_3) · [GPT Image 2.5](https://varg.ai/models/gpt_image_2_5) · [Nano Banana 3](https://varg.ai/models/nano_banana_3) · [ElevenLabs v3](https://varg.ai/models/eleven_v3)
 
 1 credit is $0.01 on every model. You pay the provider's price with no markup, and a 5.5% fee when you top up. [Pricing](https://varg.ai/pricing)
 
